@@ -5,7 +5,7 @@ export default {
   name: 'Minecraft Schematic Storage',
   icon: 'mdi:minecraft',
   routes: {
-    'minecraft-schematic-storage': lazy(() => import('@'))
+    '/': lazy(() => import('@'))
   },
   category: 'Storage'
 } satisfies ModuleConfig
