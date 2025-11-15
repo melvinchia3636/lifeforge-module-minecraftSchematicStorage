@@ -1,3 +1,7 @@
 import { forgeRouter } from '@functions/routes'
 
-export default forgeRouter({})
+import entriesRoutes from './routes/entries'
+
+export default forgeRouter({
+  entries: entriesRoutes
+})

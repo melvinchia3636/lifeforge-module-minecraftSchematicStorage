@@ -1,4 +1,18 @@
 {
   "title": "Minecraft Schematic Storage",
-  "description": "A place to store schematics of all your sweet sweet buildings"
+  "description": "A place to store schematics of all your sweet sweet buildings",
+  "items": {
+    "schematic": "Schematic"
+  },
+  "modals": {
+    "entries": {
+      "create": "Create Entry"
+    }
+  },
+  "empty": {
+    "entry": {
+      "title": "No Entry Found",
+      "description": "No schematic entry found in the database. Create one by clicking the button above."
+    }
+  }
 }

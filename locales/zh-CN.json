@@ -1,4 +1,18 @@
 {
   "title": "Minecraft 设计存储",
-  "description": "一个存储您所有甜蜜建筑图纸的地方"
+  "description": "一个存储您所有甜蜜建筑图纸的地方",
+  "items": {
+    "schematic": "草图"
+  },
+  "modals": {
+    "entries": {
+      "create": "创建条目"
+    }
+  },
+  "empty": {
+    "entry": {
+      "title": "未找到条目",
+      "description": "在数据库中未找到任何示意图条目。请通过点击上面的按钮创建一个。"
+    }
+  }
 }

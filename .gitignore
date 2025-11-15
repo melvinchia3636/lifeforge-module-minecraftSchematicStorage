@@ -17,3 +17,5 @@ tsbuild
 *.njsproj
 *.sln
 *.sw?
+# Ignore Git Commit Genie data
+.gitgenie/**

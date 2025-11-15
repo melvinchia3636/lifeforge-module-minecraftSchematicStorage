@@ -1,4 +1,18 @@
 {
   "title": "Penyimpanan Skema Minecraft",
-  "description": "Tempat untuk menyimpan skematik semua bangunan anda yang hebat."
+  "description": "Tempat untuk menyimpan skematik semua bangunan anda yang hebat.",
+  "items": {
+    "schematic": "Penyimpanan"
+  },
+  "modals": {
+    "entries": {
+      "create": "Buat Entiti"
+    }
+  },
+  "empty": {
+    "entry": {
+      "title": "Tiada Entri Ditemui",
+      "description": "Tiada entri skema ditemui dalam pangkalan data. Buat satu dengan mengklik butang di atas."
+    }
+  }
 }
